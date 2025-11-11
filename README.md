@@ -11,7 +11,7 @@
 #### 🖥️ Languages
 - **C#** – primary language for backend app development
 - **SQL (T-SQL)** – stored procedures, views, and performance tuning
-- **Python - secondary language for backend and app development
+- **Python** - secondary language for backend and app development
 - **JavaScript/ TypeScript** – for interactive web components
 - **XAML** – UI markup for MAUI and WPF
 - **HTML + CSS** - UI markup for Web
@@ -76,4 +76,4 @@
 ---
 
 ### 📫 Connect with Me
-[LinkedIn](https://linkedin.com/in/michaelmendes)
+[LinkedIn](https://www.linkedin.com/in/michael-mendes-0636a8175/)
